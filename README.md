@@ -1,0 +1,2 @@
+# Wealthminer.
+Earn 
